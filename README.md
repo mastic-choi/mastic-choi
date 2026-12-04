@@ -32,13 +32,14 @@ Major:  Artificial Intelligence
 
 </ul>
 
-**동아리**
+**Team**
 
 <ul>
 
 <img src="assets/clubs/foscar-logo.png" width="240" alt="FOSCAR"><br>
 **FOSCAR, Autonomous Driving R&D Club** (2026.3.~)
 
+**Kookmin Univ., Statistical Artificial Intelligence Lab** (학부연구생, 2026.6.~)
 </ul>
 
 **스터디**
