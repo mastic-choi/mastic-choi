@@ -23,8 +23,8 @@
 
 | 대회 | 기간 | 결과 | Code |
 |---|---|---|---|
-| **AutoRace 2026 스케일카 자율주행 경진대회** | 2026.09 – 11 | **최우수상** ([한국연구재단 이사장상](assets/awards/autorace2026-award.png)) | [LimoPro_FOSCAR_Vision](https://github.com/mastic-choi/LimoPro_FOSCAR_Vision) · [autorace2026](https://github.com/smoony0226/autorace2026) |
-| **제9회 국민대학교 자율주행 경진대회 – AI-엣지 챌린지** | 2026.05 – 08 | 본선 진출 | [KURiver-KMU-auto-contest](https://github.com/mastic-choi/KURiver-KMU-auto-contest) · [parking_mission](https://github.com/leejeeu/parking_mission) |
+| **AutoRace 2026 스케일카 자율주행 경진대회** | '26.09.~11. | **최우수상** ([한국연구재단 이사장상](assets/awards/autorace2026-award.png)) | [LimoPro_FOSCAR_Vision](https://github.com/mastic-choi/LimoPro_FOSCAR_Vision) · [autorace2026](https://github.com/smoony0226/autorace2026) |
+| **제9회 국민대학교 자율주행 경진대회 – AI-엣지 챌린지** | '26.05.~08. | 본선 진출 | [KURiver-KMU-auto-contest](https://github.com/mastic-choi/KURiver-KMU-auto-contest) · [parking_mission](https://github.com/leejeeu/parking_mission) |
 
 ---
 
@@ -35,7 +35,7 @@
 <td width="260" align="center"><img src="assets/clubs/foscar-logo.png" width="200" alt="FOSCAR"></td>
 <td>
 
-<b>FOSCAR</b> · Autonomous Driving R&D Club <sub>2026.03 –</sub><br>
+<b>FOSCAR</b> · Autonomous Driving R&D Club <sub>'26.03.~</sub><br>
 ROS 2 기반 차선·객체 인식(TwinLiteNet+, CLRerNet, YOLOPv2), Pure Pursuit 제어, 주차 미션 개발
 
 </td>
@@ -44,7 +44,7 @@ ROS 2 기반 차선·객체 인식(TwinLiteNet+, CLRerNet, YOLOPv2), Pure Pursui
 <td width="260" align="center"><img src="assets/clubs/kmu-logo.jpg" width="200" alt="Kookmin University"></td>
 <td>
 
-<b>Statistical Artificial Intelligence Lab</b>, Kookmin Univ. · 학부연구생 <sub>2026.06 –</sub>
+<b>Statistical Artificial Intelligence Lab</b>, Kookmin Univ. · 학부연구생 <sub>'26.06.~</sub>
 
 </td>
 </tr>
@@ -54,9 +54,9 @@ ROS 2 기반 차선·객체 인식(TwinLiteNet+, CLRerNet, YOLOPv2), Pure Pursui
 
 ## Projects
 
-- **NVIDIA Alpamayo 2-bit MLP Quantization** <sub>(진행 중)</sub>: 주행 VLA의 language backbone MLP를 2-bit로 양자화하고 LoRA로 회복
-- **[TwinLiteNet KMU Fine-tune](https://github.com/mastic-choi/TwinLiteNet-KMU-finetune)**: 5-seed 딥 앙상블 기반 pseudo-labeling으로 차선 인식 파인튜닝 데이터 증강
 - **[FinNLP-Contrarian](https://github.com/mastic-choi/FinNLP-Contrarian)**: 뉴스 헤드라인 감성 분석으로 역발상 투자 가설을 통계적으로 검증
+- **[TwinLiteNet KMU Fine-tune](https://github.com/mastic-choi/TwinLiteNet-KMU-finetune)**: 5-seed 딥 앙상블 기반 pseudo-labeling으로 차선 인식 파인튜닝 데이터 증강
+- **NVIDIA Alpamayo 2-bit MLP Quantization** <sub>(진행 중)</sub>: 주행 VLA의 language backbone MLP를 2-bit로 양자화하고 LoRA로 회복
 
 ---
 
@@ -72,5 +72,5 @@ ROS 2 기반 차선·객체 인식(TwinLiteNet+, CLRerNet, YOLOPv2), Pure Pursui
 
 | | |
 |---|---|
-| **Kookmin University** · B.S. in Artificial Intelligence | 2023.03 – Present |
-| **Daejeon Daeshin High School** | 2020.03 – 2023.02 |
+| **Kookmin University** · B.S. in Artificial Intelligence | '23.03.~ |
+| **Daejeon Daeshin High School** | '20.03.~'23.02. |
