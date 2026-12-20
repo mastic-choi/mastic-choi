@@ -1,61 +1,76 @@
-**Choi Junsoo (최준수)**  
+<div align="center">
+
+# Choi Junsoo (최준수)
+
+**Efficient VLA · Autonomous Driving**
+
+국민대학교 인공지능학부 · FOSCAR 자율주행 동아리 · 통계적 인공지능 연구실 학부연구생
+
+<br>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS_2_Humble-22314E?style=flat-square&logo=ros&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+</div>
+
 ---
 
-### 📌 Education
-<ul>
+## Competitions
 
-**Daejeon Daeshin High School**  
-*March 2020 – February 2023*
-
-**Kookmin University**  
-*March 2023 – Present*<br>
-Major: Artificial Intelligence 
-
-</ul>
+| 대회 | 기간 | 결과 | Code |
+|---|---|---|---|
+| **AutoRace 2026 스케일카 자율주행 경진대회** | 2026.09 – 11 | **최우수상** (한국연구재단 이사장상) | [LimoPro_FOSCAR_Vision](https://github.com/mastic-choi/LimoPro_FOSCAR_Vision) · [autorace2026](https://github.com/smoony0226/autorace2026) |
+| **제9회 국민대학교 자율주행 경진대회 – AI-엣지 챌린지** | 2026.05 – 08 | 본선 진출 | [KURiver-KMU-auto-contest](https://github.com/mastic-choi/KURiver-KMU-auto-contest) · [parking_mission](https://github.com/leejeeu/parking_mission) |
 
 ---
 
-### 📌 활동
+## Experience
 
-**대회**
-<ul>
+<table>
+<tr>
+<td width="260" align="center"><img src="assets/clubs/foscar-logo.png" width="200" alt="FOSCAR"></td>
+<td>
 
-**제9회 국민대학교 자율주행 경진대회 - AI-엣지 챌린지**  
-기간: '26.05.23. ~ 08.25.<br>
-최종 성적: 본선 진출<br>
-[KURiver-KMU-auto-contest](https://github.com/mastic-choi/KURiver-KMU-auto-contest) · [parking_mission](https://github.com/leejeeu/parking_mission)
+<b>FOSCAR</b> · Autonomous Driving R&D Club <sub>2026.03 –</sub><br>
+ROS 2 기반 차선·객체 인식(TwinLiteNet+, CLRerNet, YOLOPv2), Pure Pursuit 제어, 주차 미션 개발
 
-**AutoRace 2026 스케일카 자율주행 경진대회**  
-기간: '26.09.07. ~ 11.20.<br>
-최종 성적: 최우수상 (한국연구재단 이사장상)<br>
-[LimoPro_FOSCAR_Vision](https://github.com/mastic-choi/LimoPro_FOSCAR_Vision) · [autorace2026](https://github.com/smoony0226/autorace2026)
+</td>
+</tr>
+<tr>
+<td></td>
+<td>
 
-</ul>
+<b>Statistical Artificial Intelligence Lab</b>, Kookmin Univ. · 학부연구생 <sub>2026.06 –</sub>
 
-**Team**
-<ul>
+</td>
+</tr>
+</table>
 
-<img src="assets/clubs/foscar-logo.png" width="240" alt="FOSCAR"><br>
-**FOSCAR, Autonomous Driving R&D Club** (2026.3.~)
+---
 
-**Kookmin Univ., Statistical Artificial Intelligence Lab** (학부연구생, 2026.6.~)
+## Projects
 
-</ul>
+- **NVIDIA Alpamayo 2-bit MLP Quantization** <sub>(진행 중)</sub>: 주행 VLA의 language backbone MLP를 2-bit로 양자화하고 LoRA로 회복
+- **[TwinLiteNet KMU Fine-tune](https://github.com/mastic-choi/TwinLiteNet-KMU-finetune)**: 5-seed 딥 앙상블 기반 pseudo-labeling으로 차선 인식 파인튜닝 데이터 증강
+- **[FinNLP-Contrarian](https://github.com/mastic-choi/FinNLP-Contrarian)**: 뉴스 헤드라인 감성 분석으로 역발상 투자 가설을 통계적으로 검증
 
-**스터디**
-<ul>
+---
 
-- [국민대학교 소프트웨어융합대학 자율주행 동아리 FOSCAR 26-1차 ROS 스터디](https://cs-kookmin-club.tistory.com/category/FOSCAR-%28Autonomous%20Driving%29/ROS%20%EC%8A%A4%ED%84%B0%EB%94%94)
-- [2026 Stanford CS231N: Deep Learning for Computer Vision 수강 및 스터디](https://www.youtube.com/playlist?list=PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16)
-- [2025 Stanford CME295: Transformers & Large Language Models 수강 및 스터디](https://youtu.be/Ub3GoFaUcds?si=j8_HAElMp_9AtYCl)
+## Study
 
-</ul>
+- [Stanford CS231N (2026)](https://www.youtube.com/playlist?list=PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16): Deep Learning for Computer Vision
+- [Stanford CME295 (2025)](https://youtu.be/Ub3GoFaUcds?si=j8_HAElMp_9AtYCl): Transformers & Large Language Models
+- [FOSCAR 26-1차 ROS 스터디](https://cs-kookmin-club.tistory.com/category/FOSCAR-%28Autonomous%20Driving%29/ROS%20%EC%8A%A4%ED%84%B0%EB%94%94)
 
-**프로젝트**
-<ul>
+---
 
-[뉴스 헤드라인의 감성 분석을 통해 역발상 투자 가설을 통계적으로 검증](https://github.com/mastic-choi/FinNLP-Contrarian.git)
-[5-Seed 딥 앙상블 기반 Pseudo-Labeling으로 파인튜닝 데이터 증강](https://github.com/mastic-choi/TwinLiteNet-KMU-finetune)
-NVIDIA Alpamayo-R1 주행 VLA의 MLP 2-bit 양자화와 LoRA 회복 실험(진행 중)
+## Education
 
-</ul>
+| | |
+|---|---|
+| **Kookmin University** · B.S. in Artificial Intelligence | 2023.03 – Present |
+| **Daejeon Daeshin High School** | 2020.03 – 2023.02 |
