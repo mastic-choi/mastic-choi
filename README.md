@@ -4,7 +4,7 @@
 
 **Efficient VLA · Autonomous Driving**
 
-국민대학교 인공지능학부 · FOSCAR 자율주행 동아리 · 통계적 인공지능 연구실 학부연구생
+국민대학교 인공지능학부 · FOSCAR 자율주행 동아리 · SAI Lab 학부연구생
 
 <br>
 
