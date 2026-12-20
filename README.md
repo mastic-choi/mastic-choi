@@ -41,7 +41,7 @@ ROS 2 기반 차선·객체 인식(TwinLiteNet+, CLRerNet, YOLOPv2), Pure Pursui
 </td>
 </tr>
 <tr>
-<td></td>
+<td width="260" align="center"><img src="assets/clubs/kmu-logo.jpg" width="200" alt="Kookmin University"></td>
 <td>
 
 <b>Statistical Artificial Intelligence Lab</b>, Kookmin Univ. · 학부연구생 <sub>2026.06 –</sub>
