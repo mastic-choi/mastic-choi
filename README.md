@@ -23,7 +23,7 @@
 
 | 대회 | 기간 | 결과 | Code |
 |---|---|---|---|
-| **AutoRace 2026 스케일카 자율주행 경진대회** | 2026.09 – 11 | **최우수상** (한국연구재단 이사장상) | [LimoPro_FOSCAR_Vision](https://github.com/mastic-choi/LimoPro_FOSCAR_Vision) · [autorace2026](https://github.com/smoony0226/autorace2026) |
+| **AutoRace 2026 스케일카 자율주행 경진대회** | 2026.09 – 11 | **최우수상** ([한국연구재단 이사장상](assets/awards/autorace2026-award.png)) | [LimoPro_FOSCAR_Vision](https://github.com/mastic-choi/LimoPro_FOSCAR_Vision) · [autorace2026](https://github.com/smoony0226/autorace2026) |
 | **제9회 국민대학교 자율주행 경진대회 – AI-엣지 챌린지** | 2026.05 – 08 | 본선 진출 | [KURiver-KMU-auto-contest](https://github.com/mastic-choi/KURiver-KMU-auto-contest) · [parking_mission](https://github.com/leejeeu/parking_mission) |
 
 ---
