@@ -63,7 +63,7 @@ ROS 2 기반 차선·객체 인식(TwinLiteNet+, CLRerNet, YOLOPv2), Pure Pursui
 
 - **[FinNLP-Contrarian](https://github.com/mastic-choi/FinNLP-Contrarian)**: 뉴스 헤드라인 감성 분석으로 역발상 투자 가설을 통계적으로 검증
 - **[TwinLiteNet KMU Fine-tune](https://github.com/mastic-choi/TwinLiteNet-KMU-finetune)**: 5-seed 딥 앙상블 기반 pseudo-labeling으로 차선 인식 파인튜닝 데이터 증강
-- **NVIDIA Alpamayo 2-bit MLP Quantization** <sub>(진행 중)</sub>: 주행 VLA의 language backbone MLP를 2-bit로 양자화하고 LoRA로 회복
+- **[NVIDIA Alpamayo 2-bit MLP Quantization](https://github.com/mastic-choi/alpamayo-2bit)** <sub>(진행 중)</sub>: 주행 VLA의 language backbone MLP를 2-bit로 양자화하고 LoRA로 회복
 
 ---
 
